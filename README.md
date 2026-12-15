@@ -11,6 +11,7 @@ Website: [myfield.one](https://myfield.one)
 ## Repositories
 
 - **[mfid](https://github.com/myfield-one/mfid)** — A DID method for identities owned by device or authenticator keys, without a central registry.
+- **[keychain](https://github.com/myfield-one/keychain)** — A runnable reference implementation for local MFID Keychains.
 - **[sdk](https://github.com/myfield-one/sdk)** — MyField SDK for third-party web apps: local-first object storage, end-to-end-encrypted sync, and internal MyField authorization.
 - **[card](https://github.com/myfield-one/card)** — A privacy-first digital business card by MyField.
 - **[example-app-note](https://github.com/myfield-one/example-app-note)** — A small local-first notes app built with @myfield/sdk.
@@ -25,13 +26,10 @@ before 1.0 based on feedback.
 MyField's long-term direction is open source with support for self-hosting. The
 project is still in an early, evolving stage, so we are opening it step by step.
 
-Open today: the core identity protocol `did:mfid`, the client-side
-`@myfield/sdk` with an example app, and one product, Card Field.
-
-Keychain, which manages your keys and app authorizations, is not yet open
-source; we plan to open its implementation together with a self-hosting option
-as the project matures. Each step will be taken responsibly, guided by user feedback,
-outside contributions, and what the team can maintain.
+MyField’s open-source repositories currently include `mfid` for the identity
+protocol, `keychain` for local identity management, `sdk` for app development,
+`card` for the Card Field app, and `example-app-note` as an example app built
+with the SDK.
 
 ## Products
 
